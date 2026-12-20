@@ -38,7 +38,7 @@ Admin login for the InsForge dashboard: `ROOT_ADMIN_USERNAME` / `ROOT_ADMIN_PASS
 ### Test accounts
 | Email | Password |
 |---|---|
-| `smoke-test@example.com` | `SmokeTest123!` |
+| `smoke-test@example.com` | *(local test password — set your own when recreating)* |
 | `fe-test-20261219@example.com` | `testpass12345` |
 
 ### Documentation
@@ -183,7 +183,7 @@ diagnosis card. History saves automatically (with evidence).
 ```bash
 TOKEN=$(curl -s -X POST 'http://localhost:7130/api/auth/sessions?client_type=mobile' \
   -H 'Content-Type: application/json' \
-  -d '{"email":"smoke-test@example.com","password":"SmokeTest123!"}' \
+  -d '{"email":"smoke-test@example.com","password":"<your-test-password>"}' \
   | python3 -c "import sys,json; print(json.load(sys.stdin)['accessToken'])")
 
 curl -s -X POST http://localhost:8000/investigate \
