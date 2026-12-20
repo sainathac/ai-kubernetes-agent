@@ -1,0 +1,22 @@
+[project]
+name = "ai-kubernetes-agent-backend"
+version = "0.1.0"
+description = "FastAPI orchestrator for the AI Kubernetes Troubleshooting Agent"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.34",
+    "pydantic>=2.10",
+    "pydantic-settings>=2.7",
+    "loguru>=0.7",
+    "httpx>=0.28",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

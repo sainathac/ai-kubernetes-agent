@@ -1,0 +1,40 @@
+# --- Secrets: never commit ---
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env.local
+frontend/.env.*
+!frontend/.env.example
+.mcp.json
+.insforge/
+
+# --- Agent / editor tooling ---
+.agent
+.agents
+.augment
+.claude
+.cline
+.github/copilot*
+.kilocode
+.qoder
+.qwen
+.roo
+.trae
+.windsurf
+.superpowers/
+.playwright-mcp/
+
+# --- Dependencies & builds ---
+node_modules/
+frontend/.next/
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+uv.lock.bak
+
+# --- Logs & OS junk ---
+*.log
+.DS_Store
+Thumbs.db
